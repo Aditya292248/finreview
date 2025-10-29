@@ -1,0 +1,32 @@
+{
+  "name": "finreview",
+  "version": "1.0.0",
+  "description": "AI-powered financial inclusion platform for India",
+  "private": true,
+  "workspaces": [
+    "apps/frontend",
+    "apps/backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd apps/frontend && npm run dev",
+    "dev:backend": "cd apps/backend && npm run dev",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "cd apps/frontend && npm run build",
+    "build:backend": "cd apps/backend && npm run build",
+    "start": "cd apps/backend && npm start",
+    "install:all": "npm install && cd apps/frontend && npm install && cd ../backend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "financial-inclusion",
+    "ai",
+    "bilingual",
+    "india",
+    "fintech"
+  ],
+  "author": "FinReview Team",
+  "license": "MIT"
+}
